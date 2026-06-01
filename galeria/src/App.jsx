@@ -1,0 +1,16 @@
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import Home from './components/Home'
+import Galeria from './components/Galeria'
+
+function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path='/' element={<Home />} />
+        <Route path='/galeria' element={<Galeria />} />
+      </Routes>
+    </BrowserRouter>
+  )
+}
+
+export default App
